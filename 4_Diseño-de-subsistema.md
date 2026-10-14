@@ -1,7 +1,6 @@
 ## Entradas y salidas del sistElemento Entradas esperadas Salidas esperadas
 Usuario Nombre, edad, objetivo Asignación de rutina, Objeto
 
-![alt][url]
 <img width="1044" height="531" alt="Captura de pantalla 2026-10-14 135349" src="https://github.com/user-attachments/assets/c39b5275-17e0-4cfb-85a3-b639e7f717a8" />
 
 
